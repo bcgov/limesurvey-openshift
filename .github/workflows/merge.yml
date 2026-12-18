@@ -34,7 +34,7 @@ jobs:
             tag="v$version-$GITHUB_RUN_NUMBER"
           fi
           echo "value=$tag" >> "$GITHUB_OUTPUT"
-      - uses: bcgov/actions/builder@acc058abf85bb183dad21b839a92a40a4ff47af3 # v0.14.0
+      - uses: bcgov/actions/builder@01c3fa1c94c8ccea526ce718b40d8a93bb0a2279 # v0.16.0
         with:
           package: 'limesurvey-${{ matrix.package }}'
           context: ${{ matrix.package }}
